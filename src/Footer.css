@@ -1,0 +1,14 @@
+/* Footer.css */
+
+footer {
+  background-color: #000;
+  color: #aaa;
+  text-align: center;
+  padding: 16px 24px;
+  font-size: 13px;
+  border-top: 1px solid #222;
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+}

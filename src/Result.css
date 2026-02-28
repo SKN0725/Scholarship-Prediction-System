@@ -1,0 +1,294 @@
+/* ─── ResultDashboard.css ─── */
+
+/* ── Page & Wrapper ── */
+.rd-page {
+  font-family: 'Georgia', 'Times New Roman', serif;
+  background: #f4f6f9;
+  min-height: 100vh;
+  padding: 1.5rem 2rem;
+  color: #1a1a2e;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.rd-wrapper {
+  max-width: 100%;
+  width: 100%;
+  margin: 0 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 1.25rem;
+}
+
+/* ── Hero Card ── */
+.rd-hero {
+  background: linear-gradient(135deg, #2d34f7 , #02044c);
+  border-radius: 18px;
+  padding: 2.5rem 2rem 2rem;
+  text-align: center;
+  color: #fff;
+  box-shadow: 0 8px 32px rgba(15, 76, 117, 0.25);
+  position: relative;
+  overflow: hidden;
+}
+
+.rd-hero.not-eligible {
+  background: linear-gradient(135deg, #ffb303 , #ee0303 100%);
+}
+
+.rd-hero-bg {
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(ellipse at 80% 20%, rgba(255, 255, 255, 0.08) 0%, transparent 60%);
+  pointer-events: none;
+}
+
+.rd-hero-icon {
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.18);
+  border: 3px solid rgba(255, 255, 255, 0.5);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin: 0 auto 1rem;
+  font-size: 28px;
+}
+
+.rd-hero h2 {
+  font-size: 2rem;
+  font-weight: 700;
+  margin: 0;
+  letter-spacing: -0.5px;
+}
+
+.rd-hero p {
+  opacity: 0.85;
+  margin-top: 6px;
+  font-size: 1rem;
+}
+
+.rd-stats-row {
+  display: flex;
+  gap: 1rem;
+  margin-top: 1.5rem;
+  justify-content: center;
+  flex-wrap: wrap;
+}
+
+/* ── Stat Box ── */
+.rd-stat-box {
+  background: rgba(255, 255, 255, 0.15);
+  border-radius: 12px;
+  padding: 0.75rem 1.5rem;
+  min-width: 120px;
+  backdrop-filter: blur(6px);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.rd-stat-label {
+  font-size: 0.72rem;
+  text-transform: uppercase;
+  letter-spacing: 1px;
+  opacity: 0.75;
+}
+
+.rd-stat-value {
+  font-size: 1.8rem;
+  font-weight: 800;
+  margin-top: 2px;
+}
+
+.rd-progress-track {
+  background: rgba(255, 255, 255, 0.25);
+  border-radius: 99px;
+  height: 5px;
+  margin-top: 6px;
+}
+
+.rd-progress-fill {
+  height: 100%;
+  border-radius: 99px;
+  background: rgba(255, 255, 255, 0.9);
+  transition: width 1.2s ease;
+}
+
+/* ── Generic Card ── */
+.rd-card {
+  background: #fff;
+  border-radius: 16px;
+  padding: 1.5rem;
+  box-shadow: 0 2px 16px rgba(0, 0, 0, 0.06);
+  border: 1px solid #e8ecf0;
+}
+
+.rd-card-title {
+  font-size: 1rem;
+  font-weight: 700;
+  color: #1a1a2e;
+  margin: 0 0 0.25rem;
+}
+
+.rd-card-sub {
+  font-size: 0.8rem;
+  color: #6b7280;
+  margin-bottom: 1.25rem;
+}
+
+/* ── Two Column Layout ── */
+.rd-two-col {
+  display: flex;
+  gap: 1.25rem;
+  flex-wrap: wrap;
+}
+
+.rd-col {
+  flex: 1;
+  min-width: 220px;
+}
+
+.rd-col-label {
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: #6b7280;
+  margin-bottom: 0.75rem;
+}
+
+/* ── Score Bars ── */
+.rd-score-item {
+  margin-bottom: 1rem;
+}
+
+.rd-score-row {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 4px;
+}
+
+.rd-score-label {
+  font-size: 0.85rem;
+  color: #374151;
+}
+
+.rd-score-val {
+  font-size: 0.85rem;
+  font-weight: 700;
+}
+
+.rd-track-gray {
+  background: #eef0f3;
+  border-radius: 99px;
+  height: 8px;
+}
+
+.rd-track-fill {
+  height: 100%;
+  border-radius: 99px;
+  transition: width 1.2s ease;
+}
+
+/* ── Matplotlib Chart Image ── */
+.rd-chart-img {
+  width: 60%;
+  display: block;
+  margin: 0.5rem auto 0;
+  border-radius: 8px;
+}
+
+.rd-chart-unavailable {
+  color: #94a3b8;
+  font-size: 0.85rem;
+  text-align: center;
+  padding: 2rem 0;
+}
+
+/* ── Recommendations ── */
+.rd-rec-item {
+  display: flex;
+  gap: 0.75rem;
+  align-items: flex-start;
+  padding: 0.65rem 0;
+  border-bottom: 1px solid #f1f3f5;
+}
+
+.rd-rec-item:last-child {
+  border-bottom: none;
+}
+
+.rd-rec-num {
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background: #e8f4fd;
+  color: #1b6ca8;
+  font-size: 0.75rem;
+  font-weight: 700;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-shrink: 0;
+  margin-top: 1px;
+}
+
+.rd-rec-text {
+  font-size: 0.875rem;
+  color: #374151;
+  line-height: 1.5;
+}
+
+/* ── Info Grid ── */
+.rd-info-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(160px, 1fr));
+  gap: 1rem;
+}
+
+.rd-info-item {
+  background: #f8fafc;
+  border-radius: 10px;
+  padding: 0.75rem 1rem;
+  border: 1px solid #e8ecf0;
+}
+
+.rd-info-label {
+  font-size: 0.72rem;
+  color: #9ca3af;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+}
+
+.rd-info-val {
+  font-size: 1rem;
+  font-weight: 700;
+  color: #1a1a2e;
+  margin-top: 2px;
+}
+
+/* ── Back Button ── */
+.rd-back-wrap {
+  display: flex;
+  justify-content: center;
+  padding: 0.5rem 0 1.5rem;
+}
+
+.rd-back-btn {
+  background: linear-gradient(135deg, #0f4c75, #1b6ca8);
+  color: #fff;
+  border: none;
+  border-radius: 12px;
+  padding: 0.9rem 2.8rem;
+  font-size: 1rem;
+  font-weight: 700;
+  cursor: pointer;
+  box-shadow: 0 4px 16px rgba(15, 76, 117, 0.3);
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+.rd-back-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 20px rgba(15, 76, 117, 0.45);
+}
